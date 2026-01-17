@@ -1,0 +1,95 @@
+body {
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+.vegetables_section_2 .box_section {
+    border: 2px dashed #000;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    background: #fff;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+.image_4 img {
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+
+.box_section h2 {
+    font-size: 22px;
+    margin: 8px 0;
+}
+
+
+.veg-name,
+.box_section h3,
+.box_section h2.dolor_text:nth-of-type(2) {
+    font-size: 20px !important;
+    font-weight: 600;
+    margin: 5px 0;
+}
+
+
+.text-warning {
+    font-size: 18px !important;
+    font-weight: 600;
+}
+
+
+.tempor_text {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+
+.box_section .btn {
+    background: #000;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    display: block;
+}
+
+
+.box_section .btn:hover {
+    background: #ebc30a;
+    color: #000;
+}
+
+.vegetables_section_2 .row + .row {
+    margin-top: 10px;
+}
+
+.box_section {
+    border-radius: 0 !important;
+}
+
+.arrow-btn {
+    border-radius: 0;
+    width: 60px;
+    height: 60px;
+}
+
+.arrow-btn {
+    width: 60px;     
+    height: 60px;    
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px; 
+}
